@@ -1,4 +1,4 @@
-I'm currently **Assistant Professor** in **Computer Science** at **ENSAI**
+I'm currently an **Assistant Professor** in **Computer Science** at **ENSAI**
 (*École Nationale de la Statistique et de l'Analyse de l'Information*,
 a French public higher education institution specialized in statistics and
 information processing), Bruz, France, and a member of **CREST**
@@ -9,8 +9,8 @@ My main research interest is **machine learning**, with a focus on
 
 Previously, I was first a PhD student then a postdoctoral researcher at the
 [Paris Brain Institute](https://parisbraininstitute.org/)
-in both the [ARAMIS team](https://www.aramislab.fr) and the
-[Corti-Corvol team](https://institutducerveau-icm.org/en/team/team-corti-corvol/).
+in both the [ARAMIS](https://www.aramislab.fr) and the
+[MPP+](https://parisbraininstitute.org/paris-brain-institute-research-teams/mpp-molecular-pathophysiology-parkinsons-disease) teams.
 I worked on machine learning for precision medicine in Parkinson's
 disease and was supervised by Olivier Colliot and Jean-Christophe Corvol.
 
@@ -20,6 +20,7 @@ disease and was supervised by Olivier Colliot and Jean-Christophe Corvol.
 I strive for open science and open source software in particular.
 I find creating and contributing to open source software to be a great
 learning experience.
+When I have enough time, I like contributing to open source software.
 
 More information on my contributions in the
 [Open Source Software](/open_source_software.md) section.
