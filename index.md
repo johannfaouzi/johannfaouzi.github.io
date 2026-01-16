@@ -8,7 +8,7 @@ My main research interest is **machine learning**, with a focus on
 **applications in medicine**.
 
 Previously, I was first a PhD student then a postdoctoral researcher at the
-[Paris Brain Institute](https://icm-institute.org/en/)
+[Paris Brain Institute](https://parisbraininstitute.org/)
 in both the [ARAMIS team](https://www.aramislab.fr) and the
 [Corti-Corvol team](https://institutducerveau-icm.org/en/team/team-corti-corvol/).
 I worked on machine learning for precision medicine in Parkinson's
